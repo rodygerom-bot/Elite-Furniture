@@ -12,7 +12,7 @@
     {
         "path": "/a-complete-guide-to-caring-for-upholstered-furniture/index.html",
         "type": "file",
-        "md5": "64e4218351dd2514c40c0b51773e99e1"
+        "md5": "f33ae1703ddb690b2ad6f8e910e29dd3"
     },
     {
         "path": "a-complete-guide-to-comfortable-and-space-saving-kids-and-youth-bedrooms",
@@ -32,7 +32,7 @@
     {
         "path": "/a-guide-to-elegant-living-in-luxury-salons-and-majlis/index.html",
         "type": "file",
-        "md5": "447cf7c697a285f9471c6adcb174b873"
+        "md5": "86ed12d0776d0bd5c5a4bc5428e16272"
     },
     {
         "path": "a-statement-of-luxury-in-classic-elegant-furniture",
@@ -42,7 +42,7 @@
     {
         "path": "/a-statement-of-luxury-in-classic-elegant-furniture/index.html",
         "type": "file",
-        "md5": "aa1d2d7fe4f5d747cc0027ac5f11b155"
+        "md5": "76a802f7f505439fc2cc5085a7a0a0c0"
     },
     {
         "path": "a-statement-of-luxury-in-luxury-salons-and-majlis",
@@ -52,7 +52,7 @@
     {
         "path": "/a-statement-of-luxury-in-luxury-salons-and-majlis/index.html",
         "type": "file",
-        "md5": "89b1d957cab2d93384c1b3f02c199820"
+        "md5": "ed552e99f61f8d075e2f459f36ff40ae"
     },
     {
         "path": "a-timeless-addition-to-classic-elegant-furniture",
@@ -62,7 +62,7 @@
     {
         "path": "/a-timeless-addition-to-classic-elegant-furniture/index.html",
         "type": "file",
-        "md5": "aa5ab20440511ee42e2b6b54d2e9329e"
+        "md5": "d1f168594244db5629e8921d65c0e15a"
     },
     {
         "path": "about-us-2",
@@ -162,7 +162,7 @@
     {
         "path": "/authors/sarah-m-elkins/index.html",
         "type": "file",
-        "md5": "edb186221c7f79cbcba67638fa862ef9"
+        "md5": "0170b589422ebe492ad45e9192061635"
     },
     {
         "path": "authors/sarah-m-elkins/page",
@@ -177,7 +177,7 @@
     {
         "path": "/authors/sarah-m-elkins/page/2/index.html",
         "type": "file",
-        "md5": "f8e6f01c2ee1ffb5230511093745807f"
+        "md5": "a1b7bcf4c71548b2275ba332f840259f"
     },
     {
         "path": "bringing-timeless-character-to-classic-elegant-furniture",
@@ -187,7 +187,7 @@
     {
         "path": "/bringing-timeless-character-to-classic-elegant-furniture/index.html",
         "type": "file",
-        "md5": "094b183ef5072eed841ceff1802d7b20"
+        "md5": "80d64c18528bc41e07ca0904e9fc7e3c"
     },
     {
         "path": "bringing-timeless-elegance-and-functionality-to-modern-living-spaces",
@@ -207,7 +207,7 @@
     {
         "path": "/bringing-timeless-elegance-to-the-modern-dining-room/index.html",
         "type": "file",
-        "md5": "707afc99d717140ad2d0379a65e83ce0"
+        "md5": "dec5701f427b708d8a17bb3a4e170cd0"
     },
     {
         "path": "choosing-the-right-products-for-beautiful-long-lasting-furniture",
@@ -217,7 +217,7 @@
     {
         "path": "/choosing-the-right-products-for-beautiful-long-lasting-furniture/index.html",
         "type": "file",
-        "md5": "152567f6b6cae14ae3c8aaafc1a298bb"
+        "md5": "c1d75f77d2f781b479f054c56dd39911"
     },
     {
         "path": "contact-us",
@@ -237,7 +237,7 @@
     {
         "path": "/creating-a-timeless-dining-room-with-classic-furniture-and-elegant-design/index.html",
         "type": "file",
-        "md5": "0b50d5f4a1aff3f4ca40c5dca5361ab8"
+        "md5": "b2b4a838be6572cea0f784ee280c76d8"
     },
     {
         "path": "creating-an-elegant-and-luxurious-living-room-with-timeless-furniture",
@@ -247,7 +247,17 @@
     {
         "path": "/creating-an-elegant-and-luxurious-living-room-with-timeless-furniture/index.html",
         "type": "file",
-        "md5": "33e82a8223ed93b5f7b9332c480bea5c"
+        "md5": "ec21a8bc1a37bbc82cc86a7409b1951a"
+    },
+    {
+        "path": "creating-an-elegant-and-welcoming-majlis-for-modern-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-an-elegant-and-welcoming-majlis-for-modern-homes/index.html",
+        "type": "file",
+        "md5": "882ebdae10cf344b58ac5cdef1f8b7b0"
     },
     {
         "path": "creating-an-elegant-and-welcoming-traditional-living-space",
@@ -257,7 +267,7 @@
     {
         "path": "/creating-an-elegant-and-welcoming-traditional-living-space/index.html",
         "type": "file",
-        "md5": "103110d4e64167a6bd07097879c3d3cf"
+        "md5": "4255318eff395f466d7c2b9e3322d0cd"
     },
     {
         "path": "creating-functional-and-inspiring-spaces-in-kids-and-youth-bedrooms",
@@ -267,7 +277,17 @@
     {
         "path": "/creating-functional-and-inspiring-spaces-in-kids-and-youth-bedrooms/index.html",
         "type": "file",
-        "md5": "bb4dbbeba60bcae4c5a4314aeb9b2ef5"
+        "md5": "c8aab053a11b0d39558afad728621613"
+    },
+    {
+        "path": "elevating-your-home-interior-with-elegant-and-functional-furniture",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elevating-your-home-interior-with-elegant-and-functional-furniture/index.html",
+        "type": "file",
+        "md5": "7cf2a450254d39eb2ad5d18256d534cc"
     },
     {
         "path": "enhancing-classic-elegant-furniture-with-refined-craftsmanship",
@@ -277,17 +297,17 @@
     {
         "path": "/enhancing-classic-elegant-furniture-with-refined-craftsmanship/index.html",
         "type": "file",
-        "md5": "6707e5a47ad7686b2659e5b057ffd16d"
+        "md5": "8b39208e590146f81702727f9d8c3094"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "4f00d6cbf6c11935fc7971b840479ea0"
+        "md5": "42ff724cea431c4d4387313a33c59573"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "43131e488a7a9e0d23c815daac7cf6c2"
+        "md5": "aa47fed9adbed9f9c1c870a2d34161fd"
     },
     {
         "path": "how-to-create-a-luxurious-living-room-with-elegant-furniture-and-timeless-details",
@@ -297,12 +317,32 @@
     {
         "path": "/how-to-create-a-luxurious-living-room-with-elegant-furniture-and-timeless-details/index.html",
         "type": "file",
-        "md5": "9f3133dedc9eb72b9a7f49116cd9a4d0"
+        "md5": "f337ce73130ac79c6bcea2022926d52a"
+    },
+    {
+        "path": "how-to-keep-leather-furniture-looking-beautiful-and-lasting-longer",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-keep-leather-furniture-looking-beautiful-and-lasting-longer/index.html",
+        "type": "file",
+        "md5": "bd001d72b88bc7ddee0bfc5ac82e2859"
+    },
+    {
+        "path": "how-to-make-the-most-of-space-in-a-shared-bedroom",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-make-the-most-of-space-in-a-shared-bedroom/index.html",
+        "type": "file",
+        "md5": "0087c8f73cc202a7ce9f8fb1006b9cf6"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "eb1c3b84f7aa5a54b68e65e870ab8d28"
+        "md5": "c95e47ed3cbda4594b47df241b3f061d"
     },
     {
         "path": "media",
@@ -1080,6 +1120,226 @@
         "md5": "7997d8ce9e6b3e4940932a605c14f59c"
     },
     {
+        "path": "media/posts/27",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/27/images-2026-12-01T194443.561.jpg",
+        "type": "file",
+        "md5": "9bc731638bb8847515c967ff456de509"
+    },
+    {
+        "path": "/media/posts/27/images-2026-12-01T194454.953.jpg",
+        "type": "file",
+        "md5": "a35fbca7741a288b1b89706509e82360"
+    },
+    {
+        "path": "media/posts/27/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-01T194443.561-lg.jpg",
+        "type": "file",
+        "md5": "55c778e8d0f94d7fee3945baaacc23b8"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-01T194443.561-md.jpg",
+        "type": "file",
+        "md5": "55c778e8d0f94d7fee3945baaacc23b8"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-01T194443.561-sm.jpg",
+        "type": "file",
+        "md5": "cd8015612f8b755d8da58cb5c06b54da"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-01T194443.561-xs.jpg",
+        "type": "file",
+        "md5": "02697b517964691da7983236b2c6183d"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-01T194454.953-md.jpg",
+        "type": "file",
+        "md5": "8472d1b51505f4078102c002a8cb7607"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-01T194454.953-sm.jpg",
+        "type": "file",
+        "md5": "8472d1b51505f4078102c002a8cb7607"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-01T194454.953-xs.jpg",
+        "type": "file",
+        "md5": "b391cec8d362027d530221c2e0b926b5"
+    },
+    {
+        "path": "media/posts/28",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/28/images-2026-12-01T194909.907.jpg",
+        "type": "file",
+        "md5": "3e64d2967b6accb2c508fa76a65279f3"
+    },
+    {
+        "path": "/media/posts/28/images-2026-12-01T194918.209.jpg",
+        "type": "file",
+        "md5": "00be3c881f67fcc85ec5ffef8540db95"
+    },
+    {
+        "path": "media/posts/28/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-01T194909.907-lg.jpg",
+        "type": "file",
+        "md5": "0b9aec39cb1695f5f6c7e522debe0d4f"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-01T194909.907-md.jpg",
+        "type": "file",
+        "md5": "0b9aec39cb1695f5f6c7e522debe0d4f"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-01T194909.907-sm.jpg",
+        "type": "file",
+        "md5": "0b9aec39cb1695f5f6c7e522debe0d4f"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-01T194909.907-xs.jpg",
+        "type": "file",
+        "md5": "88deb06a87024cc7c5d7e8ec685071bc"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-01T194918.209-md.jpg",
+        "type": "file",
+        "md5": "da441a8e2ef7870b7df77abb99e6a512"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-01T194918.209-sm.jpg",
+        "type": "file",
+        "md5": "7eba535fb1607975c191ee4aa281aa90"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-01T194918.209-xs.jpg",
+        "type": "file",
+        "md5": "f54bf8573bffa757e84395c00b95aaad"
+    },
+    {
+        "path": "media/posts/29",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/29/images-2026-12-01T195455.602.jpg",
+        "type": "file",
+        "md5": "6eb9e681e666d07c35d4779bb7240059"
+    },
+    {
+        "path": "/media/posts/29/images-2026-12-01T195505.094.jpg",
+        "type": "file",
+        "md5": "30443cec28fae002bec6e268d3fa3022"
+    },
+    {
+        "path": "media/posts/29/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-01T195455.602-lg.jpg",
+        "type": "file",
+        "md5": "56969bd973e2fe8f47379f7160ceb2e0"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-01T195455.602-md.jpg",
+        "type": "file",
+        "md5": "56969bd973e2fe8f47379f7160ceb2e0"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-01T195455.602-sm.jpg",
+        "type": "file",
+        "md5": "72183165627d83e34daaec6765b81e82"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-01T195455.602-xs.jpg",
+        "type": "file",
+        "md5": "8d4d0f94137393e89e2f6092a466b2f5"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-01T195505.094-md.jpg",
+        "type": "file",
+        "md5": "6d57d27849d480c5ade281d848dbb9a6"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-01T195505.094-sm.jpg",
+        "type": "file",
+        "md5": "ee056626db531ed0292d5a65f103fc4c"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-01T195505.094-xs.jpg",
+        "type": "file",
+        "md5": "8984ba7c294d7793e18bd014eb5836a9"
+    },
+    {
+        "path": "media/posts/30",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/30/images-2026-12-01T195802.009.jpg",
+        "type": "file",
+        "md5": "d2c11739740be73ab61ece6f96ebdfcc"
+    },
+    {
+        "path": "/media/posts/30/images-2026-12-01T195809.079.jpg",
+        "type": "file",
+        "md5": "443c7d64f11430bfdda0bb7ef2d50338"
+    },
+    {
+        "path": "media/posts/30/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-01T195802.009-lg.jpg",
+        "type": "file",
+        "md5": "c44c79b091aa4d1fc0bf0c0868747ee5"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-01T195802.009-md.jpg",
+        "type": "file",
+        "md5": "c44c79b091aa4d1fc0bf0c0868747ee5"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-01T195802.009-sm.jpg",
+        "type": "file",
+        "md5": "4a33b900d8734b72dc94b12d345f695e"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-01T195802.009-xs.jpg",
+        "type": "file",
+        "md5": "54c4e6a2961a0d48a924ae25923a56ce"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-01T195809.079-md.jpg",
+        "type": "file",
+        "md5": "6e67d2588dca007c3186f29ca028e66e"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-01T195809.079-sm.jpg",
+        "type": "file",
+        "md5": "7331a2414f5550b4bae09eb9e110c680"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-01T195809.079-xs.jpg",
+        "type": "file",
+        "md5": "fe07d7a0397b0f9ed575209de718ec03"
+    },
+    {
         "path": "media/posts/5",
         "type": "directory",
         "md5": false
@@ -1392,7 +1652,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "70a141376b27f417f322c24c93054d4c"
+        "md5": "129dd55baf9ecab50c2f61cb97357a29"
     },
     {
         "path": "practical-storage-and-timeless-style-for-kids-and-youth-bedrooms",
@@ -1422,7 +1682,7 @@
     {
         "path": "/redefining-elegance-in-luxury-salons-and-majlis/index.html",
         "type": "file",
-        "md5": "779198b919458ac00207b0b2579437fe"
+        "md5": "86d9ebf6dabfaae54dd51ead6eb450c5"
     },
     {
         "path": "robots.txt",
@@ -1432,7 +1692,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "e42bb23edf6e47b7de48a52c4460ae41"
+        "md5": "ed20408fd201f802f456be38ce5bc673"
     },
     {
         "path": "sitemap.xsl",
@@ -1472,7 +1732,7 @@
     {
         "path": "/tags/3-kids-and-youth-bedrooms/index.html",
         "type": "file",
-        "md5": "38160b1155cb8452067aaef0dbdc728b"
+        "md5": "88aa5cfe9f0d2e5c3321075845090cc3"
     },
     {
         "path": "tags/bunk-beds",
@@ -1482,7 +1742,7 @@
     {
         "path": "/tags/bunk-beds/index.html",
         "type": "file",
-        "md5": "45da0a9cfcffa4fa2cbf3196102479b8"
+        "md5": "18683f991c4cb91e6991ccb701b6f440"
     },
     {
         "path": "tags/carved-consoles",
@@ -1502,7 +1762,7 @@
     {
         "path": "/tags/classic-elegant-furniture/index.html",
         "type": "file",
-        "md5": "f66597a331815fb86b4d336661a784a1"
+        "md5": "78ff72d1adc95660cf2d20bc7cf2f668"
     },
     {
         "path": "tags/classic-majlis-seating",
@@ -1512,7 +1772,7 @@
     {
         "path": "/tags/classic-majlis-seating/index.html",
         "type": "file",
-        "md5": "5e4294850d38e85005ed4cba29f9fc02"
+        "md5": "69bbba044e6a4b59ba29e6af76e839ad"
     },
     {
         "path": "tags/fabric-protection",
@@ -1532,7 +1792,7 @@
     {
         "path": "/tags/furniture-materials-and-care/index.html",
         "type": "file",
-        "md5": "459235f04db575f0ac92271a4d208127"
+        "md5": "059bfcbedc2ce769243662e7b4039697"
     },
     {
         "path": "tags/gold-trim-sofas",
@@ -1547,7 +1807,7 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "9909bdb99f22cf51e425126a961fbba0"
+        "md5": "fec018666dd48eb6daaca9679607f329"
     },
     {
         "path": "tags/leather-maintenance",
@@ -1557,7 +1817,7 @@
     {
         "path": "/tags/leather-maintenance/index.html",
         "type": "file",
-        "md5": "b6624f57460c5d2ea59a569ce70df648"
+        "md5": "8141e3bc9300ffbad4ac1dfed661c3d5"
     },
     {
         "path": "tags/luxury-salons-and-majlis",
@@ -1567,7 +1827,7 @@
     {
         "path": "/tags/luxury-salons-and-majlis/index.html",
         "type": "file",
-        "md5": "afe7c66973ddbf61984e9cabf6b3d1f8"
+        "md5": "33d370881d7e06752294f78055853f6b"
     },
     {
         "path": "tags/ornate-sideboards",
@@ -1577,7 +1837,7 @@
     {
         "path": "/tags/ornate-sideboards/index.html",
         "type": "file",
-        "md5": "6950c2d6e8af28e5ea9015f0ead6561f"
+        "md5": "a4f66582d08c0ebfb3c61c746f87a406"
     },
     {
         "path": "tags/royal-velvet-salons",
@@ -1637,6 +1897,6 @@
     {
         "path": "/the-complete-guide-to-caring-for-leather-furniture/index.html",
         "type": "file",
-        "md5": "fddda5e513cb9dfa18b8941d1d8990be"
+        "md5": "2902fab971bb7a644d2b33a3c067bf9c"
     }
 ]
